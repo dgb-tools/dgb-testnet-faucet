@@ -1,0 +1,17 @@
+{
+  "name": "dgb-testnet-faucet",
+  "version": "0.1.0",
+  "description": "Free testnet26 DigiByte faucet — get tDGB to build and test on DigiDollar.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node --env-file=.env src/server.js"
+  },
+  "keywords": [],
+  "author": "Michael Emery",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
