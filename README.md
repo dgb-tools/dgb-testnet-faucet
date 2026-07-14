@@ -28,6 +28,9 @@ npm start
 
 Then open `http://localhost:8080`.
 
+**A public instance runs at [154.12.247.176:8080](http://154.12.247.176:8080)** — you
+do not need to run your own unless you want to.
+
 ## How it protects itself
 
 A faucet's only real enemy is someone draining it in a loop. Defences, in order:
